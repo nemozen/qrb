@@ -6,7 +6,9 @@ title: QRB Labs software
 
 MDB is QRB Labs' minimalist open source mining monitoring and management software, built on top of the ELK stack.
 
-<img alt="QRB Labs MDB architecture" src="images/mdb.svg" class="svg-with-background"/>
+<img max-width=600 alt="QRB Labs MDB architecture" src="images/mdb.svg" class="svg-with-background"/>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/utsy4qK2g2Y?si=kkvfWQMg_0cUU4K-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Features
 
